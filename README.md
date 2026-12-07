@@ -5,7 +5,7 @@
 <h1 align="center">Mehaan Minocha</h1>
 
 <p align="center">
-  <strong>13-year-old security researcher who shipped a 30K-line embedded firmware from scratch.</strong><br/>
+  <strong>13-year-old security researcher who shipped a 200K-line embedded firmware from scratch.</strong><br/>
   Pentester · Firmware Engineer · Open Source Builder
 </p>
 
@@ -28,7 +28,7 @@ I don't just write code — I run structured security reviews against my own wor
 
 <table>
   <tr>
-    <td align="center"><h2>30K+</h2><sub>Lines of C/C++</sub></td>
+    <td align="center"><h2>200K+</h2><sub>Lines of C/C++</sub></td>
     <td align="center"><h2>2,139</h2><sub>Automated tests</sub></td>
     <td align="center"><h2>13</h2><sub>Board targets in CI</sub></td>
     <td align="center"><h2>164</h2><sub>Commits</sub></td>
