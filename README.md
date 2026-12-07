@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.jpg" alt="Mehaan Minocha — Security Researcher & Embedded Systems Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/main/assets/profile-banner.jpg" alt="Mehaan Minocha — Security Researcher & Embedded Systems Engineer" width="100%" />
 </p>
 
 <h1 align="center">Mehaan Minocha</h1>
@@ -42,8 +42,8 @@ I don't just write code — I run structured security reviews against my own wor
 ### 📊 &nbsp; GitHub stats
 
 <p align="center">
-  <a href="https://github.com/MehaanM"><img src="https://github-readme-stats.vercel.app/api?username=MehaanM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3B82F6&icon_color=3B82F6&text_color=c9d1d9&ring_color=3B82F6" alt="GitHub Stats" height="180" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/MehaanM"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehaanM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3B82F6&text_color=c9d1d9" alt="Top Languages" height="180" /></a>
+  <a href="https://github.com/MehaanM"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MehaanM&theme=tokyonight" alt="GitHub Stats" height="180" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/MehaanM"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MehaanM&theme=tokyonight" alt="Top Languages" height="180" /></a>
 </p>
 
 <p align="center">
@@ -54,18 +54,24 @@ I don't just write code — I run structured security reviews against my own wor
 
 ### 🚀 &nbsp; Featured project
 
-<p align="center">
-  <a href="https://github.com/MehaanM/Operation-Phantom32">
-    <img src="./assets/operation-phantom32-card.png" alt="Operation Phantom32" width="100%" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <strong>FEATURED PROJECT</strong>
+      <h2>OPERATION PHANTOM32</h2>
+      <p>ESP32 wireless-security research firmware</p>
+      <p><strong>ESP32</strong> &nbsp;·&nbsp; <strong>C++</strong> &nbsp;·&nbsp; <strong>ON-DEVICE WEB UI</strong> &nbsp;·&nbsp; <strong>SECURITY ENGINEERING</strong></p>
+      <p>AUTHENTICATION &bull; DIAGNOSTICS &bull; INPUT VALIDATION &bull; CI TESTING</p>
+    </td>
+  </tr>
+</table>
 
 <h3 align="center"><a href="https://github.com/MehaanM/Operation-Phantom32">Operation Phantom32</a></h3>
 <p align="center"><em>ESP32 wireless-security research firmware — designed, built, and maintained solo</em></p>
 
 <p align="center">
-  <a href="https://github.com/MehaanM/Operation-Phantom32/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/MehaanM/Operation-Phantom32/build.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" alt="CI" /></a>&nbsp;
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/github/stars/MehaanM/Operation-Phantom32?style=flat-square&color=f1c40f" alt="Stars" /></a>&nbsp;
+  <a href="https://github.com/MehaanM/Operation-Phantom32/actions/workflows/build.yml"><img src="https://github.com/MehaanM/Operation-Phantom32/actions/workflows/build.yml/badge.svg" alt="CI" /></a>&nbsp;
+  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://badgen.net/github/stars/MehaanM/Operation-Phantom32" alt="Stars" /></a>&nbsp;
   <a href="https://github.com/MehaanM/Operation-Phantom32/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MehaanM/Operation-Phantom32?style=flat-square&color=7c3aed" alt="License" /></a>
 </p>
 
@@ -76,7 +82,7 @@ I don't just write code — I run structured security reviews against my own wor
 **By the numbers**
 
 | Metric | Value |
-|--------|------:|
+| --- | ---: |
 | Lines of C/C++ | **200K+** |
 | Automated tests | **2,139** |
 | Board targets in CI | **13** |
