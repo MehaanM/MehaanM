@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <strong>Open to internships, mentorship, and collaboration</strong>
+</p>
+
+<p align="center">
   <a href="https://github.com/MehaanM?tab=followers"><img src="https://img.shields.io/github/followers/MehaanM?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=181717" alt="Followers" /></a>&nbsp;
   <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/github/stars/MehaanM/Operation-Phantom32?style=for-the-badge&logo=github&logoColor=white&label=Star%20Phantom32&color=f1c40f" alt="Stars" /></a>
 </p>
@@ -141,7 +145,7 @@ All my research runs on **hardware I own, in isolated labs, or in CTF environmen
 </p>
 
 <p align="center">
-  <strong>Ashburn, Virginia &nbsp;·&nbsp; Open to internships, mentorship, and collaboration</strong>
+  <strong>Ashburn, Virginia</strong>
 </p>
 
 <p align="center">
