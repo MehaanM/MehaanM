@@ -5,42 +5,54 @@
 <h1 align="center">Mehaan Minocha</h1>
 
 <p align="center">
-  <strong>13-year-old security researcher who shipped a 30K-line embedded firmware from scratch.</strong><br/>
-  Pentester · Firmware Engineer · Open Source Builder
+  <a href="https://github.com/MehaanM"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=true&width=550&height=65&lines=13-year-old+Security+Researcher;200K%2B+lines+of+firmware+%E2%80%94+shipped+solo" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/badge/Featured-Operation%20Phantom32-2563eb?style=for-the-badge&logo=espressif&logoColor=white" alt="Featured project" /></a>
-  <a href="https://mehaanm.github.io/Operation-Phantom32/"><img src="https://img.shields.io/badge/Live-Web%20Flasher-00b894?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web flasher" /></a>
+  <a href="https://github.com/MehaanM?tab=followers"><img src="https://img.shields.io/github/followers/MehaanM?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=181717" alt="Followers" /></a>&nbsp;
+  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/github/stars/MehaanM/Operation-Phantom32?style=for-the-badge&logo=github&logoColor=white&label=Star%20Phantom32&color=f1c40f" alt="Stars" /></a>
 </p>
 
 ---
 
-## The short version
+### 🧭 &nbsp; About me
 
-I'm a student in Virginia who builds security tools and firmware for microcontrollers. My main project, **Operation Phantom32**, is an ESP32 wireless security research toolkit that I designed, wrote, tested, and maintain solo. It has its own web dashboard, browser-based flasher, transactional crash recovery, and a CI pipeline that builds for 13 different boards on every push.
+I'm a student in **Ashburn, Virginia** who builds security tools and firmware for microcontrollers. I designed, wrote, tested, and maintain a **200,000+ line ESP32 security research toolkit** — solo, from scratch.
 
 I don't just write code — I run structured security reviews against my own work and fix every finding, because shipping something you haven't tried to break isn't shipping.
 
 ---
 
-## Operation Phantom32 — by the numbers
+### ⚡ &nbsp; Tech stack
 
-<table>
-  <tr>
-    <td align="center"><h2>30K+</h2><sub>Lines of C/C++</sub></td>
-    <td align="center"><h2>2,139</h2><sub>Automated tests</sub></td>
-    <td align="center"><h2>13</h2><sub>Board targets in CI</sub></td>
-    <td align="center"><h2>164</h2><sub>Commits</sub></td>
-  </tr>
-</table>
-
-<p>
-  <a href="https://github.com/MehaanM/Operation-Phantom32/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/MehaanM/Operation-Phantom32/build.yml?branch=main&style=flat-square&label=CI" alt="CI status" /></a>
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/github/stars/MehaanM/Operation-Phantom32?style=flat-square&color=f1c40f" alt="Stars" /></a>
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/github/repo-size/MehaanM/Operation-Phantom32?style=flat-square" alt="Repo size" /></a>
-  <a href="https://github.com/MehaanM/Operation-Phantom32/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MehaanM/Operation-Phantom32?style=flat-square&color=blueviolet" alt="License" /></a>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,linux,kali,arduino,git,github,vscode&perline=13" alt="Tech stack" /></a>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />&nbsp;
+  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />&nbsp;
+  <img src="https://img.shields.io/badge/Ethical%20Hacking-00b894?style=for-the-badge" alt="Ethical Hacking" />&nbsp;
+  <img src="https://img.shields.io/badge/Firmware%20Dev-2563eb?style=for-the-badge" alt="Firmware Dev" />&nbsp;
+  <img src="https://img.shields.io/badge/Wireless%20Security-7c3aed?style=for-the-badge" alt="Wireless Security" />
+</p>
+
+---
+
+### 📊 &nbsp; GitHub stats
+
+<p align="center">
+  <a href="https://github.com/MehaanM"><img src="https://github-readme-stats.vercel.app/api?username=MehaanM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3B82F6&icon_color=3B82F6&text_color=c9d1d9&ring_color=3B82F6" alt="GitHub Stats" height="180" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/MehaanM"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehaanM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3B82F6&text_color=c9d1d9" alt="Top Languages" height="180" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MehaanM"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MehaanM&theme=tokyonight&hide_border=true&background=0d1117&ring=3B82F6&fire=f1c40f&currStreakLabel=3B82F6&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak" /></a>
+</p>
+
+---
+
+### 🚀 &nbsp; Featured project
 
 <p align="center">
   <a href="https://github.com/MehaanM/Operation-Phantom32">
@@ -48,86 +60,84 @@ I don't just write code — I run structured security reviews against my own wor
   </a>
 </p>
 
-**What's in it:**
+<h3 align="center"><a href="https://github.com/MehaanM/Operation-Phantom32">Operation Phantom32</a></h3>
+<p align="center"><em>ESP32 wireless-security research firmware — designed, built, and maintained solo</em></p>
 
-- **Wireless security modules** — Wi-Fi scanning, beacon analysis, probe request monitoring, BLE reconnaissance, SSID fuzzing, evil twin detection, and more
-- **On-device web dashboard** — Full admin UI served directly from the ESP32, with authentication, session management, CSRF protection, and per-route rate limiting
-- **Browser flasher** — Flash firmware from any browser over USB, no drivers or toolchain required
-- **Crash recovery** — Transactional NVS writes with brownout detection and automatic rollback, so credentials survive power loss
-- **Real CI pipeline** — 13-board build matrix, 2,139 unit tests, AddressSanitizer + UBSan, branch coverage gates, cppcheck static analysis, dependency scanning, and SBOM generation
-- **5 completed security reviews** — Structured audits covering auth bypass, resource exhaustion, fail-open logic, JSON injection, credential truncation, and more — every actionable finding fixed
-
-> **[View the source](https://github.com/MehaanM/Operation-Phantom32)** · **[Read the docs](https://github.com/MehaanM/Operation-Phantom32/tree/main/docs)** · **[Try the web flasher](https://mehaanm.github.io/Operation-Phantom32/)**
-
----
-
-## What I work with
+<p align="center">
+  <a href="https://github.com/MehaanM/Operation-Phantom32/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/MehaanM/Operation-Phantom32/build.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" alt="CI" /></a>&nbsp;
+  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/github/stars/MehaanM/Operation-Phantom32?style=flat-square&color=f1c40f" alt="Stars" /></a>&nbsp;
+  <a href="https://github.com/MehaanM/Operation-Phantom32/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MehaanM/Operation-Phantom32?style=flat-square&color=7c3aed" alt="License" /></a>
+</p>
 
 <table>
   <tr>
-    <td valign="top"><strong>Languages</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111" alt="C" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=fff" alt="C++" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=fff" alt="Java" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=fff" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=fff" alt="CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Security</strong></td>
+
+**By the numbers**
+
+| Metric | Value |
+|--------|------:|
+| Lines of C/C++ | **200K+** |
+| Automated tests | **2,139** |
+| Board targets in CI | **13** |
+| Security reviews completed | **5** |
+| Commits | **164** |
+
+</td>
     <td>
-      <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=fff" alt="Kali Linux" />
-      <img src="https://img.shields.io/badge/Pentesting-111?style=flat-square&logo=hackthebox&logoColor=9fef00" alt="Pentesting" />
-      <img src="https://img.shields.io/badge/Wireless%20Security-0078D4?style=flat-square&logo=wifi&logoColor=fff" alt="Wireless security" />
-      <img src="https://img.shields.io/badge/Threat%20Modeling-dc2626?style=flat-square" alt="Threat modeling" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Embedded</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=fff" alt="ESP32" />
-      <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=fff" alt="PlatformIO" />
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=fff" alt="Arduino" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Tools</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=fff" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111" alt="Linux" />
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=fff" alt="VS Code" />
-    </td>
+
+**What's inside**
+
+🔐 &nbsp; Auth, sessions, CSRF, rate limiting<br/>
+📡 &nbsp; Wi-Fi scanning, BLE recon, beacon analysis<br/>
+🖥️ &nbsp; On-device web dashboard<br/>
+⚡ &nbsp; Browser flasher — no drivers needed<br/>
+🛡️ &nbsp; Transactional NVS with crash recovery<br/>
+🧪 &nbsp; ASan + UBSan, coverage gates, SBOM<br/>
+🔍 &nbsp; 5 adversarial security reviews — all fixed
+
+</td>
   </tr>
 </table>
 
----
-
-## How I think about security
-
-I approach security the way a pentester should: build it, then break it, then fix what broke.
-
-Every module I write gets authentication checks, input validation, and rate limiting from the start. Then I run adversarial reviews — looking for resource exhaustion, fail-open logic, injection vectors, credential handling mistakes, and crash-recovery edge cases. I've completed **five full security audits** against my own codebase and fixed every actionable finding.
-
-I believe security skills carry a responsibility. All my research runs on **hardware I own, in isolated labs, or in CTF environments**. I do not support or practice unauthorized access.
+<p align="center">
+  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>&nbsp;
+  <a href="https://github.com/MehaanM/Operation-Phantom32/tree/main/docs"><img src="https://img.shields.io/badge/Read%20Docs-2563eb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs" /></a>&nbsp;
+  <a href="https://mehaanm.github.io/Operation-Phantom32/"><img src="https://img.shields.io/badge/Web%20Flasher-00b894?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Flasher" /></a>
+</p>
 
 ---
 
-## Currently exploring
+### 🔐 &nbsp; Security philosophy
 
-- Advanced wireless protocol analysis (802.11 management frames, WPA handshake mechanics)
-- Embedded systems security hardening (secure boot, NVS encryption, firmware signing)
-- Building out more ESP32 board support and hardware abstraction
-- Contributing to open-source security tooling
+> *Build it. Break it. Fix what broke.*
+
+Every module gets authentication, input validation, and rate limiting from the start. Then I run adversarial reviews — looking for resource exhaustion, fail-open logic, injection vectors, credential handling mistakes, and crash-recovery edge cases. I've completed **five full security audits** against my own codebase and fixed every actionable finding.
+
+All my research runs on **hardware I own, in isolated labs, or in CTF environments**. I do not support or practice unauthorized access.
+
+---
+
+### 🔭 &nbsp; Currently exploring
+
+```text
+🛜  Advanced 802.11 protocol analysis — management frames, WPA handshakes
+🔒  Embedded security hardening — secure boot, NVS encryption, firmware signing
+🧩  Expanding ESP32 board support and hardware abstraction
+🌐  Contributing to open-source security tooling
+```
 
 ---
 
 <p align="center">
-  <a href="https://github.com/MehaanM"><img src="https://img.shields.io/badge/Follow-MehaanM-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow" /></a>
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/badge/Star-Phantom32-f1c40f?style=for-the-badge&logo=github&logoColor=111" alt="Star" /></a>
+  <a href="https://github.com/MehaanM"><img src="https://img.shields.io/badge/Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow" /></a>&nbsp;
+  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/badge/Star%20Phantom32-f1c40f?style=for-the-badge&logo=github&logoColor=111" alt="Star" /></a>
 </p>
 
-<p align="center"><sub>Ashburn, Virginia · Open to internships, mentorship, and collaboration</sub></p>
+<p align="center">
+  <strong>Ashburn, Virginia &nbsp;·&nbsp; Open to internships, mentorship, and collaboration</strong>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MehaanM&style=flat-square&color=3B82F6&label=Profile+views" alt="Profile views" />
+</p>
