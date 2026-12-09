@@ -25,15 +25,13 @@ jobs:
 
           REPO = "MehaanM/Operation-Phantom32"
 
-          lifetime = json.loads(subprocess.check_output([
+          import base64
+          content_b64 = subprocess.check_output([
               "gh", "api",
               f"repos/{REPO}/contents/traffic/lifetime.json",
               "--jq", ".content"
-          ]))
-          # gh returns base64-encoded content; decode it
-          import base64
-          if isinstance(lifetime, str):
-              lifetime = json.loads(base64.b64decode(lifetime))
+          ]).decode().strip()
+          lifetime = json.loads(base64.b64decode(content_b64))
 
           totals = lifetime.get("totals", {})
           clones = f'{totals.get("clones", 0):,}'
