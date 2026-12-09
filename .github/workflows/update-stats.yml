@@ -1,0 +1,138 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    - cron: '30 0 * * *'  # 30 min after the traffic workflow runs
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    name: Update README stats
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+
+      - name: Fetch stats and update README
+        env:
+          GH_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, re, subprocess
+
+          REPO = "MehaanM/Operation-Phantom32"
+
+          lifetime = json.loads(subprocess.check_output([
+              "gh", "api",
+              f"repos/{REPO}/contents/traffic/lifetime.json",
+              "--jq", ".content"
+          ]))
+          # gh returns base64-encoded content; decode it
+          import base64
+          if isinstance(lifetime, str):
+              lifetime = json.loads(base64.b64decode(lifetime))
+
+          totals = lifetime.get("totals", {})
+          clones = f'{totals.get("clones", 0):,}'
+          unique_clones = f'{totals.get("unique_clones", 0):,}'
+          views = f'{totals.get("views", 0):,}'
+          unique_views = f'{totals.get("unique_views", 0):,}'
+          downloads = f'{lifetime.get("downloads", 0):,}+'
+          stars = str(lifetime.get("stars", 0))
+          forks = str(lifetime.get("forks", 0))
+
+          releases = len(lifetime.get("download_history", {}))
+
+          referrers = lifetime.get("referrers", {})
+          top_referrer = max(referrers, key=lambda r: referrers[r]["count"]) if referrers else "—"
+
+          commits = subprocess.check_output([
+              "gh", "api", f"repos/{REPO}",
+              "--jq", ".size"
+          ]).decode().strip()
+          # Get actual commit count
+          commits_data = subprocess.check_output([
+              "gh", "api", f"repos/{REPO}/commits",
+              "--method", "HEAD", "-i"
+          ], stderr=subprocess.STDOUT).decode()
+          # Parse Link header for last page to get total commits
+          import urllib.parse
+          commit_count = None
+          for line in commits_data.splitlines():
+              if line.lower().startswith("link:"):
+                  match = re.search(r'page=(\d+)>; rel="last"', line)
+                  if match:
+                      commit_count = int(match.group(1)) * 30  # rough estimate
+          if not commit_count:
+              commit_count = int(subprocess.check_output([
+                  "gh", "api", f"repos/{REPO}",
+                  "--jq", ".size"
+              ]).decode().strip())
+
+          # Use the contributors stats for a better commit count
+          try:
+              contributors = json.loads(subprocess.check_output([
+                  "gh", "api", f"repos/{REPO}/contributors",
+                  "--jq", "[.[].contributions] | add"
+              ]))
+              if isinstance(contributors, int) and contributors > 0:
+                  commit_count = contributors
+          except Exception:
+              pass
+
+          with open("README.md") as f:
+              readme = f.read()
+
+          # Update traffic table
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Git Clones</td>)',
+              rf'\g<1>{clones}\g<2>', readme)
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Unique Cloners</td>)',
+              rf'\g<1>{unique_clones}\g<2>', readme)
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Page Views</td>)',
+              rf'\g<1>{views}\g<2>', readme)
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Unique Visitors</td>)',
+              rf'\g<1>{unique_views}\g<2>', readme)
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Firmware Downloads</td>)',
+              rf'\g<1>{downloads}\g<2>', readme)
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Releases</td>)',
+              rf'\g<1>{releases}\g<2>', readme)
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Stars</td>)',
+              rf'\g<1>{stars}\g<2>', readme)
+          readme = re.sub(
+              r'(<td align="center"><strong>)[^<]+(</strong><br/>Top Referrer</td>)',
+              rf'\g<1>{top_referrer}\g<2>', readme)
+
+          # Update "By the numbers" table
+          readme = re.sub(
+              r'(\| Commits \| \*\*)\d+(\*\* \|)',
+              rf'\g<1>{commit_count}\g<2>', readme)
+
+          with open("README.md", "w") as f:
+              f.write(readme)
+
+          print(f"Clones: {clones} ({unique_clones} unique)")
+          print(f"Views: {views} ({unique_views} unique)")
+          print(f"Downloads: {downloads}")
+          print(f"Stars: {stars} | Releases: {releases}")
+          print(f"Top referrer: {top_referrer}")
+          print(f"Commits: {commit_count}")
+          PYEOF
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore: update traffic stats $(date -u +%Y-%m-%d)"
+          git push
