@@ -88,10 +88,10 @@ I don't just write code — I run structured security reviews against my own wor
 | Metric | Value |
 | --- | ---: |
 | Lines of C/C++ | **200K+** |
-| Automated tests | **2,139** |
+| Automated tests | **2,160** |
 | Board targets in CI | **13** |
 | Security reviews completed | **5** |
-| Commits | **164** |
+| Commits | **188** |
 
 </td>
     <td>
@@ -107,6 +107,25 @@ I don't just write code — I run structured security reviews against my own wor
 🔍 &nbsp; 5 adversarial security reviews — all fixed
 
 </td>
+  </tr>
+</table>
+
+<h3 align="center">📈 &nbsp; Traffic &amp; Adoption</h3>
+
+<p align="center"><em>Lifetime stats tracked since Nov 25, 2026</em></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><strong>4,189</strong><br/>Git Clones</td>
+    <td align="center"><strong>495</strong><br/>Unique Cloners</td>
+    <td align="center"><strong>510</strong><br/>Page Views</td>
+    <td align="center"><strong>27</strong><br/>Unique Visitors</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>4,100+</strong><br/>Firmware Downloads</td>
+    <td align="center"><strong>3</strong><br/>Releases</td>
+    <td align="center"><strong>2</strong><br/>Stars</td>
+    <td align="center"><strong>github.com</strong><br/>Top Referrer</td>
   </tr>
 </table>
 
