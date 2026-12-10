@@ -21,7 +21,7 @@
 
 ### 🧭 &nbsp; About me
 
-I'm a student in **Ashburn, Virginia** who builds security tools and firmware for microcontrollers. I designed, wrote, tested, and maintain a **200,000+ line ESP32 security research toolkit** — solo, from scratch.
+I'm a student who builds security tools and firmware for microcontrollers. I designed, wrote, tested, and maintain a **200,000+ line ESP32 security research toolkit** — solo, from scratch.
 
 I don't just write code — I run structured security reviews against my own work and fix every finding, because shipping something you haven't tried to break isn't shipping.
 
@@ -163,9 +163,6 @@ All my research runs on **hardware I own, in isolated labs, or in CTF environmen
   <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/badge/Star%20Phantom32-f1c40f?style=for-the-badge&logo=github&logoColor=111" alt="Star" /></a>
 </p>
 
-<p align="center">
-  <strong>Ashburn, Virginia</strong>
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MehaanM&style=flat-square&color=3B82F6&label=Profile+views" alt="Profile views" />
