@@ -91,7 +91,7 @@ I don't just write code — I run structured security reviews against my own wor
 | Automated tests | **2,160** |
 | Board targets in CI | **13** |
 | Security reviews completed | **5** |
-| Commits | **188** |
+| Commits | **189** |
 
 </td>
     <td>
