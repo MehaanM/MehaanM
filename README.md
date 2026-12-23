@@ -91,7 +91,7 @@ I don't just write code — I run structured security reviews against my own wor
 | Automated tests | **2,160** |
 | Board targets in CI | **13** |
 | Security reviews completed | **5** |
-| Commits | **255** |
+| Commits | **263** |
 
 </td>
     <td>
@@ -116,15 +116,15 @@ I don't just write code — I run structured security reviews against my own wor
 
 <table align="center">
   <tr>
-    <td align="center"><strong>8,140</strong><br/>Git Clones</td>
-    <td align="center"><strong>1,334</strong><br/>Unique Cloners</td>
-    <td align="center"><strong>11,113</strong><br/>Page Views</td>
-    <td align="center"><strong>6,283</strong><br/>Unique Visitors</td>
+    <td align="center"><strong>9,752</strong><br/>Git Clones</td>
+    <td align="center"><strong>1,395</strong><br/>Unique Cloners</td>
+    <td align="center"><strong>11,384</strong><br/>Page Views</td>
+    <td align="center"><strong>6,421</strong><br/>Unique Visitors</td>
   </tr>
   <tr>
-    <td align="center"><strong>8,492+</strong><br/>Firmware Downloads</td>
-    <td align="center"><strong>7</strong><br/>Releases</td>
-    <td align="center"><strong>641</strong><br/>Stars</td>
+    <td align="center"><strong>8,928+</strong><br/>Firmware Downloads</td>
+    <td align="center"><strong>8</strong><br/>Releases</td>
+    <td align="center"><strong>644</strong><br/>Stars</td>
     <td align="center"><strong>com.reddit.frontpage</strong><br/>Top Referrer</td>
   </tr>
 </table>
