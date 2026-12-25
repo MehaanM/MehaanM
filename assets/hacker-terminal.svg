@@ -1,0 +1,47 @@
+<svg viewBox="0 0 860 276" width="860" height="276" xmlns="http://www.w3.org/2000/svg" font-family="'SFMono-Regular','Courier New',Consolas,monospace">
+<defs>
+  <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+    <feGaussianBlur stdDeviation="0.9" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#00ff41" opacity="0.05"/>
+  </pattern>
+  <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0f1a0f"/><stop offset="1" stop-color="#070b07"/>
+  </linearGradient>
+  <style>
+    .t{font-size:15px;dominant-baseline:alphabetic;}
+    .b{font-weight:700;}
+    .cv0{animation:rev0 0.83s steps(26) 0.40s both,hide0 0.3s 1.23s both;}@keyframes rev0{to{transform:translateX(240.0px);}}@keyframes hide0{to{opacity:0;}}.cv1{animation:rev1 1.54s steps(48) 1.39s both,hide1 0.3s 2.93s both;}@keyframes rev1{to{transform:translateX(438.0px);}}@keyframes hide1{to{opacity:0;}}.cv2{animation:rev2 1.06s steps(33) 3.09s both,hide2 0.3s 4.14s both;}@keyframes rev2{to{transform:translateX(303.0px);}}@keyframes hide2{to{opacity:0;}}.cv3{animation:rev3 1.38s steps(43) 4.30s both,hide3 0.3s 5.68s both;}@keyframes rev3{to{transform:translateX(393.0px);}}@keyframes hide3{to{opacity:0;}}.cv4{animation:rev4 1.60s steps(50) 5.84s both,hide4 0.3s 7.44s both;}@keyframes rev4{to{transform:translateX(456.0px);}}@keyframes hide4{to{opacity:0;}}.cv5{animation:rev5 1.63s steps(51) 7.60s both,hide5 0.3s 9.23s both;}@keyframes rev5{to{transform:translateX(465.0px);}}@keyframes hide5{to{opacity:0;}}.cv6{animation:rev6 0.64s steps(20) 9.39s both,hide6 0.3s 10.03s both;}@keyframes rev6{to{transform:translateX(186.0px);}}@keyframes hide6{to{opacity:0;}}.cur{opacity:0;animation:appear 0.01s 10.19s forwards,blink 1.05s steps(1) 10.19s infinite;}@keyframes appear{to{opacity:1;}}@keyframes blink{0%,50%{opacity:1;}50.01%,100%{opacity:0;}}
+  </style>
+</defs>
+
+<rect x="1" y="1" width="858" height="274" rx="10" fill="#0a0f0a" stroke="#15381a" stroke-width="1.5"/>
+<rect x="1" y="1" width="858" height="38" rx="10" fill="url(#edge)"/>
+<rect x="1" y="28" width="858" height="10" fill="url(#edge)"/>
+<line x1="1" y1="38" x2="859" y2="38" stroke="#15381a" stroke-width="1"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="46" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="68" cy="20" r="6" fill="#27c93f"/>
+<text x="430" y="24" text-anchor="middle" class="t" fill="#2ea043" font-size="13">mehaan@phantom32: ~ — zsh</text>
+
+<g filter="url(#glow)" xml:space="preserve">
+<text x="26" y="72" textLength="234.0" lengthAdjust="spacingAndGlyphs" class="t"><tspan fill="#39d353">mehaan@phantom32:~$ </tspan><tspan fill="#c8ffd4">whoami</tspan></text>
+<text x="26" y="102" textLength="432.0" lengthAdjust="spacingAndGlyphs" class="t" fill="#7ee787">mehaan // 13 y/o security researcher + pentester</text>
+<text x="26" y="132" textLength="297.0" lengthAdjust="spacingAndGlyphs" class="t"><tspan fill="#39d353">mehaan@phantom32:~$ </tspan><tspan fill="#c8ffd4">cat stack.txt</tspan></text>
+<text x="26" y="162" textLength="387.0" lengthAdjust="spacingAndGlyphs" class="t" fill="#7ee787">C  C++  Python  Kali  ESP32  RF / WiFi  BLE</text>
+<text x="26" y="192" textLength="450.0" lengthAdjust="spacingAndGlyphs" class="t"><tspan fill="#39d353">mehaan@phantom32:~$ </tspan><tspan fill="#c8ffd4">./operation_phantom32 --status</tspan></text>
+<text x="26" y="222" textLength="459.0" lengthAdjust="spacingAndGlyphs" class="t"><tspan class="b" fill="#00e676">[OK] </tspan><tspan fill="#7ee787">200,000+ lines : 2,160 tests : 5 audits passed</tspan></text>
+<text x="26" y="252" textLength="180.0" lengthAdjust="spacingAndGlyphs" class="t"><tspan fill="#39d353">mehaan@phantom32:~$ </tspan></text>
+</g>
+<rect class="cv cv0" x="25" y="57" width="240.0" height="23" fill="#0a0f0a"/>
+<rect class="cv cv1" x="25" y="87" width="438.0" height="23" fill="#0a0f0a"/>
+<rect class="cv cv2" x="25" y="117" width="303.0" height="23" fill="#0a0f0a"/>
+<rect class="cv cv3" x="25" y="147" width="393.0" height="23" fill="#0a0f0a"/>
+<rect class="cv cv4" x="25" y="177" width="456.0" height="23" fill="#0a0f0a"/>
+<rect class="cv cv5" x="25" y="207" width="465.0" height="23" fill="#0a0f0a"/>
+<rect class="cv cv6" x="25" y="237" width="186.0" height="23" fill="#0a0f0a"/>
+<rect class="cur" x="206.0" y="237" width="9.0" height="18" fill="#00e676"/>
+<rect x="1" y="38" width="858" height="237" fill="url(#scan)" pointer-events="none"/>
+</svg>
