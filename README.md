@@ -54,6 +54,16 @@ I don't just write code — I run structured security reviews against my own wor
   <a href="https://github.com/MehaanM"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MehaanM&theme=tokyonight&hide_border=true&background=0d1117&ring=3B82F6&fire=f1c40f&currStreakLabel=3B82F6&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak" /></a>
 </p>
 
+<h3 align="center">🐍 &nbsp; My contribution graph, eaten live</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/github-snake.svg" />
+    <img alt="A snake crawling across Mehaan's GitHub contribution squares and eating them" src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
+
 ---
 
 ### 🚀 &nbsp; Featured project
