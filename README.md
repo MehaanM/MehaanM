@@ -5,7 +5,7 @@
 <h1 align="center">Mehaan Minocha</h1>
 
 <p align="center">
-  <a href="https://github.com/MehaanM"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=true&width=550&height=65&lines=13-year-old+Security+Researcher;200K%2B+lines+of+firmware+%E2%80%94+shipped+solo" alt="Typing SVG" /></a>
+  <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/main/assets/hacker-terminal.svg" alt="mehaan@phantom32 terminal booting: whoami, tech stack, and Operation Phantom32 status" width="760" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ---
 
-### 🧭 &nbsp; About me
+### About me
 
 I'm a student who builds security tools and firmware for microcontrollers. I designed, wrote, tested, and maintain a **200,000+ line ESP32 security research toolkit** — solo, from scratch.
 
@@ -27,7 +27,7 @@ I don't just write code — I run structured security reviews against my own wor
 
 ---
 
-### ⚡ &nbsp; Tech stack
+### Tech stack
 
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,linux,kali,arduino,git,github,vscode&perline=13" alt="Tech stack" /></a>
@@ -43,7 +43,7 @@ I don't just write code — I run structured security reviews against my own wor
 
 ---
 
-### 📊 &nbsp; GitHub stats
+### GitHub stats
 
 <p align="center">
   <a href="https://github.com/MehaanM"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MehaanM&theme=tokyonight" alt="GitHub Stats" height="180" /></a>&nbsp;&nbsp;
@@ -51,10 +51,10 @@ I don't just write code — I run structured security reviews against my own wor
 </p>
 
 <p align="center">
-  <a href="https://github.com/MehaanM"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MehaanM&theme=tokyonight&hide_border=true&background=0d1117&ring=3B82F6&fire=f1c40f&currStreakLabel=3B82F6&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak" /></a>
+  <a href="https://github.com/MehaanM"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MehaanM&theme=tokyonight&hide_border=true&background=0d1117&ring=00FF41&fire=39D353&currStreakLabel=00FF41&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak" /></a>
 </p>
 
-<h3 align="center">🐍 &nbsp; My contribution graph, eaten live</h3>
+<h3 align="center">My contribution graph, eaten live</h3>
 
 <p align="center">
   <picture>
@@ -66,7 +66,7 @@ I don't just write code — I run structured security reviews against my own wor
 
 ---
 
-### 🚀 &nbsp; Featured project
+### Featured project
 
 <table align="center">
   <tr>
@@ -108,19 +108,19 @@ I don't just write code — I run structured security reviews against my own wor
 
 **What's inside**
 
-🔐 &nbsp; Auth, sessions, CSRF, rate limiting<br/>
-📡 &nbsp; Wi-Fi scanning, BLE recon, beacon analysis<br/>
-🖥️ &nbsp; On-device web dashboard<br/>
-⚡ &nbsp; Browser flasher — no drivers needed<br/>
-🛡️ &nbsp; Transactional NVS with crash recovery<br/>
-🧪 &nbsp; ASan + UBSan, coverage gates, SBOM<br/>
-🔍 &nbsp; 5 adversarial security reviews — all fixed
+&gt;&nbsp; Auth, sessions, CSRF, rate limiting<br/>
+&gt;&nbsp; Wi-Fi scanning, BLE recon, beacon analysis<br/>
+&gt;&nbsp; On-device web dashboard<br/>
+&gt;&nbsp; Browser flasher — no drivers needed<br/>
+&gt;&nbsp; Transactional NVS with crash recovery<br/>
+&gt;&nbsp; ASan + UBSan, coverage gates, SBOM<br/>
+&gt;&nbsp; 5 adversarial security reviews — all fixed
 
 </td>
   </tr>
 </table>
 
-<h3 align="center">📈 &nbsp; Traffic &amp; Adoption</h3>
+<h3 align="center">Traffic &amp; Adoption</h3>
 
 <p align="center"><em>Lifetime stats tracked since Nov 25, 2026</em></p>
 
@@ -147,7 +147,7 @@ I don't just write code — I run structured security reviews against my own wor
 
 ---
 
-### 🔐 &nbsp; Security philosophy
+### Security philosophy
 
 > *Build it. Break it. Fix what broke.*
 
@@ -157,13 +157,13 @@ All my research runs on **hardware I own, in isolated labs, or in CTF environmen
 
 ---
 
-### 🔭 &nbsp; Currently exploring
+### Currently exploring
 
 ```text
-🛜  Advanced 802.11 protocol analysis — management frames, WPA handshakes
-🔒  Embedded security hardening — secure boot, NVS encryption, firmware signing
-🧩  Expanding ESP32 board support and hardware abstraction
-🌐  Contributing to open-source security tooling
+> Advanced 802.11 protocol analysis — management frames, WPA handshakes
+> Embedded security hardening — secure boot, NVS encryption, firmware signing
+> Expanding ESP32 board support and hardware abstraction
+> Contributing to open-source security tooling
 ```
 
 ---
@@ -175,5 +175,5 @@ All my research runs on **hardware I own, in isolated labs, or in CTF environmen
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MehaanM&style=flat-square&color=3B82F6&label=Profile+views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=MehaanM&style=flat-square&color=00FF41&label=Profile+views" alt="Profile views" />
 </p>
