@@ -10,10 +10,10 @@ import json
 import math
 import sys
 from bisect import bisect_right
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 from html import escape
 
-from kit import INK, MUTED, NEON, Sheet, n, night, pts, screen
+from kit import INK, MUTED, NEON, Sheet, lerp, n, night, pts, screen
 
 SHADES = ("#00ff41", "#12a644", "#0f6d33", "#3f7a57")
 OTHER = "#24402f"
@@ -57,9 +57,21 @@ def date_marks(start, end, count):
 
 
 def build(facts, phone=False):
-    stars = sorted(moment(s) for s in facts["stars"])
-    total, updated = len(stars), max(moment(facts["updated"]), stars[-1])
-    start = stars[0]
+    times, totals = zip(*((moment(t), total) for t, total in facts["history"]))
+    start, updated, total = times[0], times[-1], totals[-1]
+
+    def stars(t):
+        """How many there were at a moment, on a straight line between the counts on either side."""
+        i = bisect_right(times, t)
+        if i in (0, len(times)):
+            return total if i else 0
+        return lerp(totals[i - 1], totals[i], (t - times[i - 1]) / (times[i] - times[i - 1]))
+
+    def reached(count, since):
+        """The first moment there were this many, looking from another moment on."""
+        i = next(i for i in range(bisect_right(times, since), len(times)) if totals[i] >= count)
+        return lerp(times[i - 1], times[i], (count - totals[i - 1]) / (totals[i] - totals[i - 1]))
+
     if phone:
         width, height, big = 480, 640, 84
         left, right, top, base = 58, 452, 196, 392
@@ -85,12 +97,12 @@ def build(facts, phone=False):
         body.append(f'<text x="{n(x)}" y="{base + 24}" text-anchor="middle" font-size="14" fill="{MUTED}">{f"{mark:%b %Y}" if span > 330 * 86400 else day(mark)}</text>')
     grid = f'<path d="{"".join(lines)}" class="grid"/>'
 
-    # The curve, sampled from the real time of every star
+    # The curve
     samples = 150 if phone else 220
     curve = []
     for i in range(samples + 1):
         t = start + (updated - start) * (i / samples)
-        curve.append(at(t, bisect_right(stars, t)))
+        curve.append(at(t, stars(t)))
     trace = "M" + "L".join(f"{n(x, 1)} {n(y, 1)}" for x, y in curve)
     area = f"{trace}L{right} {base}L{left} {base}Z"
     ex, ey = curve[-1]
@@ -116,18 +128,17 @@ def build(facts, phone=False):
 
     # The best day, called out next to the climb it caused
     caption = right - len(f"{total:,}") * big * WIDE - 14  # where the words beside the big number end
-    by_day = {}
-    for s in stars:
-        by_day[s.date()] = by_day.get(s.date(), 0) + 1
-    best = max(by_day, key=by_day.get)
-    if total >= 20 and len(by_day) > 2:
-        dawn = datetime(best.year, best.month, best.day, tzinfo=timezone.utc)
-        dusk = min(dawn + timedelta(days=1), updated)
-        dawn = max(dawn, start)
-        low, high = bisect_right(stars, dawn), bisect_right(stars, dusk)
-        (x0, y0), (x, y) = at(dawn, low), at(stars[(low + high) // 2], (low + high) // 2)
+    dawns = [start.replace(hour=0, minute=0, second=0, microsecond=0)]
+    while dawns[-1] + timedelta(days=1) < updated:
+        dawns.append(dawns[-1] + timedelta(days=1))
+    gains = {d: round(stars(d + timedelta(days=1)) - stars(max(d, start))) for d in dawns}
+    best = max(gains, key=gains.get)
+    if total >= 20 and len(gains) > 2 and gains[best] > 0:
+        dawn, dusk = max(best, start), min(best + timedelta(days=1), updated)
+        half = (stars(dawn) + stars(dusk)) / 2
+        (x0, y0), (x, y) = at(dawn, stars(dawn)), at(reached(half, dawn), half)
         climb = [p for p in curve if x0 - 1 <= p[0] <= at(dusk, 0)[0] + 1]
-        words, em = f"+{by_day[best]:,} in one day", 19 if phone else 20
+        words, em = f"+{gains[best]:,} in one day", 19 if phone else 20
         room = len(words) * em * WIDE
         tx = min(max(left + 14, x - 8), right - room)
         # Above everything the curve does underneath the words
@@ -144,7 +155,7 @@ def build(facts, phone=False):
                         f'<text x="{n(tx)}" y="{n(ty + 18)}" font-size="14" fill="{MUTED}">{day(best)}</text>')
 
     # Heads-up display
-    days = max(1, math.ceil((stars[-1] - start).total_seconds() / 86400))
+    days = max(1, math.ceil(span / 86400))
     body.append(f'<circle class="nav" cx="33" cy="30" r="4" fill="{NEON}"/><text x="46" y="35" font-size="15" font-weight="700" fill="{INK}">GITHUB STATS</text>')
     if phone:
         body.append(f'<text x="28" y="{big + 34}" font-size="{big}" font-weight="700" fill="{NEON}">{total:,}</text>'
@@ -186,7 +197,7 @@ def build(facts, phone=False):
     defs = (night(0.5, 0.55, 0.85) + f'<linearGradient id="area" gradientUnits="userSpaceOnUse" x1="0" y1="{top}" x2="0" y2="{base}"><stop stop-color="{NEON}" stop-opacity=".3"/><stop offset="1" stop-color="{NEON}" stop-opacity=".02"/></linearGradient>')
     css = (f".grid{{fill:none;stroke:{NEON};stroke-opacity:.16;stroke-width:1px;stroke-dasharray:1.5 5}}.beam{{fill:none;stroke-linejoin:round;stroke-linecap:round}}"
            "@keyframes bl{0%,60%{opacity:1}70%,100%{opacity:.15}}.nav{animation:bl 1.1s linear infinite}" + "".join(sheet.rules))
-    about = (f"{total:,} stars in {days} days, with {by_day[best]:,} on {day(best)}. " + ", ".join(f"{v} {k}" for v, k in tiles)
+    about = (f"{total:,} stars in {days} days" + (f", with {gains[best]:,} on {day(best)}" if gains[best] > 0 else "") + ". " + ", ".join(f"{v} {k}" for v, k in tiles)
              + ". Languages: " + ", ".join(f"{name} {text}" for name, _, text, _ in legend) + ".")
     return screen(width, height, "GitHub stats", about, css, defs, "".join(body))
 

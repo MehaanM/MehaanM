@@ -46,7 +46,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOGIN: ${{ github.repository_owner }}
         run: |
-          python3 scripts/facts.py "$LOGIN" facts.json
+          # The star history lives next to the pictures. Without it, begin with the one in scripts.
+          git fetch -q --depth 1 origin output
+          git show FETCH_HEAD:stars.json > dist/stars.json 2>/dev/null || cp scripts/stars.json dist/stars.json
+          python3 scripts/facts.py "$LOGIN" dist/stars.json facts.json
           python3 scripts/stats.py facts.json dist/stats.svg
           python3 scripts/stats.py facts.json dist/stats-phone.svg phone
           python3 scripts/button.py facts.json dist/follow.svg follow
@@ -59,7 +62,7 @@ jobs:
             python3 "scripts/$art.py" "dist/$art-phone.svg" phone
           done
 
-      - name: Publish the pictures to the output branch
+      - name: Publish the pictures and the star history to the output branch
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865  # v4
         with:
           target_branch: output
