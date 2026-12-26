@@ -1,175 +1,85 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/main/assets/profile-banner.jpg" alt="Mehaan Minocha — Security Researcher & Embedded Systems Engineer" width="100%" />
-</p>
-
-<h1 align="center">Mehaan Minocha</h1>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/main/assets/hacker-terminal.svg" alt="mehaan@phantom32 terminal booting: whoami, tech stack, and Operation Phantom32 status" width="760" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/header-phone.svg">
+    <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/header.svg" width="100%" alt="Mehaan Minocha, 13 years old. Cybersecurity, software and embedded systems. Learning how systems work, and how to secure them.">
+  </picture>
 </p>
 
 <p align="center">
-  <strong>Open to internships, mentorship, and collaboration</strong>
+  I'm a <strong>13-year-old student and security&nbsp;researcher</strong>.<br>
+  I build security tools and firmware for microcontrollers, and then I try&nbsp;to&nbsp;break&nbsp;them.<br>
+  I'm also practicing <strong>advanced hacking in legal environments</strong>, such as isolated labs&nbsp;and&nbsp;CTFs.
 </p>
 
 <p align="center">
-  <a href="https://github.com/MehaanM?tab=followers"><img src="https://img.shields.io/github/followers/MehaanM?style=for-the-badge&logo=github&logoColor=white&label=Follow&color=181717" alt="Followers" /></a>&nbsp;
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/github/stars/MehaanM/Operation-Phantom32?style=for-the-badge&logo=github&logoColor=white&label=Star%20Phantom32&color=f1c40f" alt="Stars" /></a>
-</p>
-
----
-
-### About me
-
-I'm a student who builds security tools and firmware for microcontrollers. I designed, wrote, tested, and maintain a **200,000+ line ESP32 security research toolkit** — solo, from scratch.
-
-I don't just write code — I run structured security reviews against my own work and fix every finding, because shipping something you haven't tried to break isn't shipping.
-
----
-
-### Tech stack
-
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,linux,kali,arduino,git,github,vscode&perline=13" alt="Tech stack" /></a>
+  <strong>Open to internships, mentorship and collaboration.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />&nbsp;
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />&nbsp;
-  <img src="https://img.shields.io/badge/Ethical%20Hacking-00b894?style=for-the-badge" alt="Ethical Hacking" />&nbsp;
-  <img src="https://img.shields.io/badge/Firmware%20Dev-2563eb?style=for-the-badge" alt="Firmware Dev" />&nbsp;
-  <img src="https://img.shields.io/badge/Wireless%20Security-7c3aed?style=for-the-badge" alt="Wireless Security" />
-</p>
-
----
-
-### GitHub stats
-
-<p align="center">
-  <a href="https://github.com/MehaanM"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MehaanM&theme=tokyonight" alt="GitHub Stats" height="180" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/MehaanM"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MehaanM&theme=tokyonight" alt="Top Languages" height="180" /></a>
+  <a href="https://github.com/MehaanM?tab=followers"><img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/follow.svg" width="290" alt="Follow MehaanM on GitHub"></a>
+  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/star.svg" width="290" alt="Star Operation Phantom32 on GitHub"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MehaanM"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MehaanM&theme=tokyonight&hide_border=true&background=0d1117&ring=00FF41&fire=39D353&currStreakLabel=00FF41&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak" /></a>
+  <a href="https://github.com/MehaanM/Operation-Phantom32/discussions"><kbd>&nbsp; Start a conversation &nbsp;</kbd></a>
+  <a href="https://github.com/MehaanM?tab=repositories"><kbd>&nbsp; See my repositories &nbsp;</kbd></a>
 </p>
 
-<h3 align="center">My contribution graph, scanned from above</h3>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/contribution-flyover.svg" alt="A stealth aircraft sweeping Mehaan's contribution calendar at night. Each active day rises as a tower as tall as its contribution count." width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/stats-phone.svg">
+    <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/stats.svg" width="100%" alt="GitHub stats: stars over time, languages, forks, downloads and releases.">
+  </picture>
 </p>
 
----
-
-### Featured project
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <strong>FEATURED PROJECT</strong>
-      <h2>OPERATION PHANTOM32</h2>
-      <p>ESP32 wireless-security research firmware</p>
-      <p><strong>ESP32</strong> &nbsp;·&nbsp; <strong>C++</strong> &nbsp;·&nbsp; <strong>ON-DEVICE WEB UI</strong> &nbsp;·&nbsp; <strong>SECURITY ENGINEERING</strong></p>
-      <p>AUTHENTICATION &bull; DIAGNOSTICS &bull; INPUT VALIDATION &bull; CI TESTING</p>
-    </td>
-  </tr>
-</table>
-
-<h3 align="center"><a href="https://github.com/MehaanM/Operation-Phantom32">Operation Phantom32</a></h3>
-<p align="center"><em>ESP32 wireless-security research firmware — designed, built, and maintained solo</em></p>
-
 <p align="center">
-  <a href="https://github.com/MehaanM/Operation-Phantom32/actions/workflows/build.yml"><img src="https://github.com/MehaanM/Operation-Phantom32/actions/workflows/build.yml/badge.svg" alt="CI" /></a>&nbsp;
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://badgen.net/github/stars/MehaanM/Operation-Phantom32" alt="Stars" /></a>&nbsp;
-  <a href="https://github.com/MehaanM/Operation-Phantom32/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MehaanM/Operation-Phantom32?style=flat-square&color=7c3aed" alt="License" /></a>
+  <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/contribution-flyover.svg" width="100%" alt="A stealth aircraft sweeps my contribution calendar at night. Every active day rises as a tower as tall as its contribution count.">
 </p>
 
-<table>
-  <tr>
-    <td>
-
-**By the numbers**
-
-| Metric | Value |
-| --- | ---: |
-| Lines of C/C++ | **200K+** |
-| Automated tests | **2,160** |
-| Board targets in CI | **13** |
-| Security reviews completed | **5** |
-| Commits | **281** |
-
-</td>
-    <td>
-
-**What's inside**
-
-&gt;&nbsp; Auth, sessions, CSRF, rate limiting<br/>
-&gt;&nbsp; Wi-Fi scanning, BLE recon, beacon analysis<br/>
-&gt;&nbsp; On-device web dashboard<br/>
-&gt;&nbsp; Browser flasher — no drivers needed<br/>
-&gt;&nbsp; Transactional NVS with crash recovery<br/>
-&gt;&nbsp; ASan + UBSan, coverage gates, SBOM<br/>
-&gt;&nbsp; 5 adversarial security reviews — all fixed
-
-</td>
-  </tr>
-</table>
-
-<h3 align="center">Traffic &amp; Adoption</h3>
-
-<p align="center"><em>Lifetime stats tracked since Nov 25, 2026</em></p>
-
-<table align="center">
-  <tr>
-    <td align="center"><strong>10,325</strong><br/>Git Clones</td>
-    <td align="center"><strong>1,549</strong><br/>Unique Cloners</td>
-    <td align="center"><strong>12,082</strong><br/>Page Views</td>
-    <td align="center"><strong>6,755</strong><br/>Unique Visitors</td>
-  </tr>
-  <tr>
-    <td align="center"><strong>9,313+</strong><br/>Firmware Downloads</td>
-    <td align="center"><strong>8</strong><br/>Releases</td>
-    <td align="center"><strong>658</strong><br/>Stars</td>
-    <td align="center"><strong>com.reddit.frontpage</strong><br/>Top Referrer</td>
-  </tr>
-</table>
-
 <p align="center">
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>&nbsp;
-  <a href="https://github.com/MehaanM/Operation-Phantom32/tree/main/docs"><img src="https://img.shields.io/badge/Read%20Docs-2563eb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs" /></a>&nbsp;
-  <a href="https://mehaanm.github.io/Operation-Phantom32/"><img src="https://img.shields.io/badge/Web%20Flasher-00b894?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Flasher" /></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/keyboard-phone.svg">
+    <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/keyboard.svg" width="100%" alt="Tech stack: C, C++, Python, Java, JavaScript, HTML, CSS, ESP32, Arduino, PlatformIO, Kali Linux, Git, GitHub and VS Code.">
+  </picture>
 </p>
 
----
-
-### Security philosophy
-
-> *Build it. Break it. Fix what broke.*
-
-Every module gets authentication, input validation, and rate limiting from the start. Then I run adversarial reviews — looking for resource exhaustion, fail-open logic, injection vectors, credential handling mistakes, and crash-recovery edge cases. I've completed **five full security audits** against my own codebase and fixed every actionable finding.
-
-All my research runs on **hardware I own, in isolated labs, or in CTF environments**. I do not support or practice unauthorized access.
-
----
-
-### Currently exploring
-
-```text
-> Advanced 802.11 protocol analysis — management frames, WPA handshakes
-> Embedded security hardening — secure boot, NVS encryption, firmware signing
-> Expanding ESP32 board support and hardware abstraction
-> Contributing to open-source security tooling
-```
-
----
-
 <p align="center">
-  <a href="https://github.com/MehaanM"><img src="https://img.shields.io/badge/Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow" /></a>&nbsp;
-  <a href="https://github.com/MehaanM/Operation-Phantom32"><img src="https://img.shields.io/badge/Star%20Phantom32-f1c40f?style=for-the-badge&logo=github&logoColor=111" alt="Star" /></a>
+  <a href="https://github.com/MehaanM/Operation-Phantom32">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/board-phone.svg">
+      <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/board.svg" width="100%" alt="Featured project: Operation Phantom32, security research firmware for the ESP32 with its own web dashboard.">
+    </picture>
+  </a>
 </p>
 
+[Operation Phantom32](https://github.com/MehaanM/Operation-Phantom32) turns an inexpensive ESP32 board into a wireless security lab. It has more than 80 tools for Wi-Fi and Bluetooth research, and you control them from a web page that the board hosts itself. The firmware builds for 16 boards, is checked by over 2,200 automated tests, and can be installed straight from a browser.
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MehaanM&style=flat-square&color=00FF41&label=Profile+views" alt="Profile views" />
+  <a href="https://github.com/MehaanM/Operation-Phantom32"><kbd>&nbsp; Source code &nbsp;</kbd></a>
+  <a href="https://mehaanm.github.io/Operation-Phantom32/"><kbd>&nbsp; Install it &nbsp;</kbd></a>
+  <a href="https://github.com/MehaanM/Operation-Phantom32/tree/main/docs"><kbd>&nbsp; Documentation &nbsp;</kbd></a>
+  <a href="https://www.youtube.com/watch?v=75shu5DCqmM"><kbd>&nbsp; Watch the demo &nbsp;</kbd></a>
+</p>
+
+### Build it. Break it. Fix what broke.
+
+Once something works, I go back and attack it. I have finished 13 security reviews of my own firmware so far. These are three of the problems they turned up:
+
+- **The rate limiter gave up under pressure.** When it was too busy to check a request, it let the request through. Now it refuses. [See&nbsp;the&nbsp;fix](https://github.com/MehaanM/Operation-Phantom32/commit/94a083e)
+- **The backup could not be restored.** Password changes are backed up in case the power is cut, but the copy lost the end of the password hash, so restoring it would have locked the owner out. [See&nbsp;the&nbsp;fix](https://github.com/MehaanM/Operation-Phantom32/commit/c5fe439)
+- **The rollback had nowhere to go.** A bad update was meant to fall back to the previous version, but the flash layout only had room for one. [See&nbsp;the&nbsp;fix](https://github.com/MehaanM/Operation-Phantom32/commit/9dedf87)
+
+### What I'm exploring
+
+- Wi-Fi protocol analysis, especially management frames and WPA handshakes
+- Embedded hardening: secure boot, encrypted storage and signed firmware
+- Support for more ESP32 boards
+- Contributing to open-source security tools
+
+### Ground rules
+
+All of my research runs on hardware I own, in isolated labs, or in CTF environments. I do not support or practice unauthorized access.
+
+<p align="center">
+  <sub>Every picture here is drawn by <a href="https://github.com/MehaanM/MehaanM/tree/main/scripts">a Python script</a>, and the numbers are updated four times a day.</sub>
 </p>
