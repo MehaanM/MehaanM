@@ -54,14 +54,10 @@ I don't just write code — I run structured security reviews against my own wor
   <a href="https://github.com/MehaanM"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MehaanM&theme=tokyonight&hide_border=true&background=0d1117&ring=00FF41&fire=39D353&currStreakLabel=00FF41&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak" /></a>
 </p>
 
-<h3 align="center">My contribution graph, eaten live</h3>
+<h3 align="center">My contribution graph, scanned from above</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MehaanM/MehaanM/output/github-snake.svg" />
-    <img alt="A snake crawling across Mehaan's GitHub contribution squares and eating them" src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/github-snake.svg" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/MehaanM/MehaanM/output/contribution-flyover.svg" alt="A stealth aircraft sweeping Mehaan's contribution calendar at night. Each active day rises as a tower as tall as its contribution count." width="100%" />
 </p>
 
 ---
